@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         // Remplacer TON_USER par ton identifiant Docker Hub
-        IMAGE     = "TON_USER/taskflow"
+        IMAGE     = "assiaane/taskflow"
         TAG       = "${BUILD_NUMBER}"
         CONTAINER = "taskflow-app"
     }
